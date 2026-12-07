@@ -1,0 +1,382 @@
+# PROJECT: SMART FARMER – THE AGRICULTURAL REVOLUTION OF SRI LANKA
+
+Act as a senior web developer, UI/UX designer, and agricultural technology specialist.
+
+Your task is to design and develop a complete, modern, professional, and fully functional agricultural technology website named **SMART FARMER**.
+
+The main purpose of this project is to introduce a new farming revolution in Sri Lanka by connecting traditional agriculture with modern technology, artificial intelligence, innovation, and smart farming solutions.
+
+# 1. CRITICAL LANGUAGE REQUIREMENT
+
+This is an extremely important requirement:
+
+- Write all source code using HTML, CSS, and JavaScript normally.
+- The development instructions and code comments can be in English.
+- HOWEVER, THE ENTIRE WEBSITE USER INTERFACE MUST BE IN SINHALA LANGUAGE ONLY.
+- Every heading, paragraph, navigation item, button, label, notification, form, placeholder, menu, card, footer section, and error message must be displayed in Sinhala.
+- Do not display English translations alongside Sinhala text.
+- Do not use English words in the website content, except for the official brand name "SMART FARMER".
+- Use natural, grammatically correct Sinhala suitable for Sri Lankan farmers.
+- Use a Sinhala Unicode-compatible font such as Noto Sans Sinhala.
+- Ensure all Sinhala characters display correctly across desktop, tablet, and mobile browsers.
+
+IMPORTANT: The PROMPT is written in English, but the GENERATED WEBSITE MUST BE COMPLETELY IN SINHALA.
+
+# 2. WEBSITE ONLY – NOT A MOBILE APPLICATION
+
+Build a complete browser-based WEBSITE ONLY.
+
+Strict requirements:
+- Do not create an Android application.
+- Do not create an iOS application.
+- Do not generate APK files.
+- Do not create a mobile application interface.
+- Do not use mobile-app navigation or application-style layouts.
+- Build a real, functional website accessible through Google Chrome, Mozilla Firefox, Microsoft Edge, and other modern web browsers.
+- Create a responsive website that adapts to desktop, laptop, tablet, and mobile browser screen sizes.
+
+# 3. TECHNOLOGY STACK
+
+Use:
+- HTML5 for structure.
+- CSS3 for styling and animations.
+- Vanilla JavaScript for functionality.
+- Responsive CSS layouts.
+- Modern CSS Flexbox and Grid.
+- SVG icons or an appropriate icon library.
+- External APIs only when necessary and available.
+
+Organize the project into:
+- index.html
+- style.css
+- script.js
+- assets/
+
+Keep the code clean, reusable, well-organized, and easy to maintain.
+
+# 4. BRAND IDENTITY AND DESIGN
+
+Website Name: SMART FARMER
+
+Main Sinhala Slogan:
+"නවීන තාක්ෂණයෙන් හෙට දවසේ ගොවිතැනට"
+
+Secondary Slogan:
+"ශ්‍රී ලංකාවේ කෘෂිකර්මාන්තයේ නව පෙරළියක්"
+
+Create a premium agricultural technology visual identity.
+
+Color palette:
+- Deep Forest Green
+- Fresh Agricultural Green
+- White
+- Light Green
+- Golden Yellow
+
+Design requirements:
+- Professional agricultural technology appearance.
+- Modern and visually attractive layout.
+- Large agricultural hero images.
+- Beautiful farming illustrations.
+- Smooth animations.
+- Elegant cards and content sections.
+- Professional navigation bar.
+- Modern buttons and hover effects.
+- Beautiful footer.
+- Consistent spacing and typography.
+
+The website should look like a professional international agricultural technology platform designed specifically for Sri Lanka.
+
+# 5. WEBSITE STRUCTURE AND MAIN FEATURES
+
+## A. HOMEPAGE
+
+Create an impressive homepage featuring:
+
+- A beautiful full-width hero section.
+- High-quality Sri Lankan agricultural landscape photography.
+- SMART FARMER brand identity.
+- Main Sinhala slogan.
+- Short Sinhala introduction.
+- Attractive call-to-action buttons.
+- Featured agricultural services.
+- Latest agricultural news.
+- Featured crop information.
+- Smart farming technology highlights.
+- Statistics and farming achievements.
+
+All visible text must be in Sinhala.
+
+## B. SMART FARMING TECHNOLOGY
+
+Create a dedicated section explaining modern farming technologies.
+
+Include:
+- Drip irrigation systems.
+- Greenhouse farming.
+- Hydroponic farming.
+- Automated irrigation.
+- Soil monitoring technology.
+- Agricultural drones.
+- Smart farming equipment.
+- Sustainable agriculture.
+
+Each technology should have:
+- A relevant image.
+- A Sinhala title.
+- A Sinhala description.
+- Benefits.
+- Practical applications.
+
+## C. CROP CULTIVATION GUIDES
+
+Create a comprehensive crop cultivation information system.
+
+Include categories such as:
+
+- Rice cultivation.
+- Vegetable cultivation.
+- Fruit cultivation.
+- Tea cultivation.
+- Coconut cultivation.
+- Spice cultivation.
+
+IMPORTANT: Display all crop names and descriptions in Sinhala.
+
+Each crop page or card should include:
+- Crop information.
+- Soil requirements.
+- Suitable climate.
+- Planting instructions.
+- Water requirements.
+- Fertilizer guidance.
+- Common pests and diseases.
+- Harvesting information.
+- Estimated cultivation duration.
+
+Provide search and category filtering functionality.
+
+## D. AGRICULTURAL WEATHER INFORMATION
+
+Create a modern weather information dashboard for farmers.
+
+Include:
+- Current temperature.
+- Rainfall information.
+- Humidity.
+- Wind conditions.
+- Weather forecasts.
+- Farming-related weather recommendations.
+
+Allow users to select Sri Lankan districts.
+
+Use a real weather API when available.
+
+Do not invent live weather information. Clearly label demonstration data whenever real API data is unavailable.
+
+## E. AGRICULTURAL MARKET PRICES
+
+Create an agricultural market price information section.
+
+Include:
+- Vegetable prices.
+- Fruit prices.
+- Rice prices.
+- Other agricultural product prices.
+
+Features:
+- Searchable price list.
+- Product categories.
+- Date of price update.
+- Market information.
+- Price comparison.
+- Historical price trends using charts.
+
+Use verified data sources when available. Never present fabricated prices as real market prices.
+
+## F. AI AGRICULTURAL ASSISTANT
+
+Create a special AI-powered agricultural assistant section.
+
+Its purpose is to help farmers understand agricultural problems and find useful information.
+
+Features:
+- Interactive question-and-answer interface.
+- Crop cultivation guidance.
+- General plant disease information.
+- Fertilizer information.
+- Irrigation recommendations.
+- Pest management guidance.
+
+The entire assistant interface must be in Sinhala.
+
+Do not pretend to provide AI responses when no AI backend is connected. Provide a clear demonstration mode or a real AI API integration when available.
+
+## G. PLANT DISEASE INFORMATION
+
+Create an agricultural plant disease identification feature.
+
+Include:
+- Image upload interface.
+- Crop selection.
+- Plant disease information.
+- Symptoms and prevention information.
+- Suggested next steps.
+
+If image-based AI analysis is not connected, clearly identify this as a demonstration feature and do not claim to diagnose uploaded images.
+
+## H. FARMER COMMUNITY
+
+Create a community section for Sri Lankan farmers.
+
+Include:
+- Farmer discussions.
+- Questions and answers.
+- Success stories.
+- Agricultural experiences.
+- Farming tips.
+- Community suggestions.
+
+Design an attractive community interface with Sinhala content.
+
+Real posting and discussion functionality should use a suitable backend. Do not simulate successful submissions without actually saving the data.
+
+## I. AGRICULTURAL NEWS AND UPDATES
+
+Create a dedicated agricultural news section.
+
+Include:
+- Latest agricultural news.
+- New farming technologies.
+- Government agricultural announcements.
+- Farmer support programs.
+- Agricultural research.
+- Important farming updates.
+
+Use relevant images and attractive news cards.
+
+## J. ABOUT SMART FARMER
+
+Explain the mission, vision, and purpose of SMART FARMER.
+
+Mission:
+To empower Sri Lankan farmers through technology, knowledge, innovation, and sustainable agricultural practices.
+
+Vision:
+To build a smarter, more productive, and technology-driven agricultural future for Sri Lanka.
+
+Translate all visible descriptions into natural Sinhala.
+
+## K. CONTACT SECTION
+
+Create a professional contact page.
+
+Include:
+- Contact form.
+- Name field.
+- Email field.
+- Subject field.
+- Message field.
+- Submit button.
+- Contact information.
+
+Every form label, placeholder, and validation message must be in Sinhala.
+
+Implement proper form validation.
+
+# 6. NAVIGATION SYSTEM
+
+Create a professional website navigation bar with the following Sinhala menu items:
+
+- මුල් පිටුව
+- ස්මාර්ට් ගොවිතැන
+- වගා මාර්ගෝපදේශ
+- කාලගුණ තොරතුරු
+- වෙළෙඳපොළ මිල ගණන්
+- කෘෂි සහායක
+- ගොවි ප්‍රජාව
+- අප ගැන
+- සම්බන්ධ වන්න
+
+Use smooth scrolling or proper website page navigation.
+
+# 7. FUNCTIONALITY REQUIREMENTS
+
+All major website features must work.
+
+Implement:
+- Functional navigation.
+- Search functionality.
+- Crop category filtering.
+- Interactive agricultural information cards.
+- Working form validation.
+- Responsive navigation menu.
+- Interactive dashboard elements.
+- Dynamic content rendering.
+- Weather API integration when configured.
+- Charts for agricultural market prices.
+- Image upload interface for plant disease information.
+- Smooth animations.
+- Loading indicators.
+- User-friendly success and error messages.
+
+Do not add buttons that do nothing.
+
+Do not display fake success messages.
+
+Do not claim that unavailable APIs or backend functionality are working.
+
+# 8. RESPONSIVE DESIGN
+
+The website must work properly on:
+- Desktop computers.
+- Laptops.
+- Tablets.
+- Mobile phone web browsers.
+
+Use responsive breakpoints and modern CSS techniques.
+
+IMPORTANT: Mobile responsiveness does not mean creating a mobile application. The product must remain a browser-based website.
+
+# 9. PERFORMANCE AND ACCESSIBILITY
+
+- Optimize images.
+- Use lazy loading where appropriate.
+- Avoid unnecessary JavaScript libraries.
+- Ensure fast page loading.
+- Use semantic HTML.
+- Provide proper image alternative text in Sinhala.
+- Maintain readable Sinhala typography.
+- Ensure good color contrast.
+- Test compatibility with major browsers.
+
+# 10. FINAL DELIVERABLE
+
+Generate the complete website source code.
+
+Provide:
+1. Complete index.html.
+2. Complete style.css.
+3. Complete script.js.
+4. Required assets and folder structure.
+5. Instructions for running the website locally.
+6. Instructions for publishing it using GitHub Pages.
+
+Make sure all files work together correctly.
+
+Do not provide only a website design or a static mockup. Implement all functionality that can reasonably work without an external backend, and clearly document features requiring API keys or server-side services.
+
+# FINAL INSTRUCTIONS
+
+Create SMART FARMER as a beautiful, modern, premium-quality agricultural technology WEBSITE that represents a new farming revolution in Sri Lanka.
+
+The website must be visually impressive, practical, accessible, and useful for real Sri Lankan farmers.
+
+ABSOLUTE RULES:
+1. BUILD A WEBSITE ONLY.
+2. DO NOT BUILD A MOBILE APPLICATION.
+3. USE HTML, CSS, AND JAVASCRIPT.
+4. THE ENTIRE VISIBLE WEBSITE MUST BE IN SINHALA LANGUAGE ONLY.
+5. THE ONLY EXCEPTION FOR ENGLISH TEXT IN THE WEBSITE IS THE BRAND NAME "SMART FARMER".
+6. DO NOT LEAVE ANY PLACEHOLDER ENGLISH TEXT IN THE FINAL WEBSITE.
+7. DELIVER COMPLETE, WORKING WEBSITE SOURCE CODE.
